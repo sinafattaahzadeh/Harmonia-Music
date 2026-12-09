@@ -1,0 +1,8 @@
+<resources>
+    <style name="Theme.Harmonia" parent="android:Theme.Material.Light.NoActionBar" />
+    <style name="Theme.Harmonia.Splash" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/splash_background</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_splash_music</item>
+        <item name="postSplashScreenTheme">@style/Theme.Harmonia</item>
+    </style>
+</resources>
